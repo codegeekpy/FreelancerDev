@@ -246,6 +246,7 @@ body {
 .maintext {
     background-color: #282c34;
     padding: 40px 20px;
+    padding-bottom: 60px;
     display: flex;
     align-items: center;
     flex-direction: column;
@@ -296,7 +297,7 @@ body {
 
 .Pros {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: center;
     align-items: center;
     flex-wrap: wrap;
     width: 100%;
@@ -328,9 +329,14 @@ body {
     transform: translateY(-5px);
 }
 
+.pro a {
+    text-decoration: none;
+    color: inherit;
+}
+
 .pro:hover a {
     /* This is to override inline styles on links inside .pro elements */
-    color: white !important;
+    color: white;
 }
 
 /* =================
@@ -448,6 +454,11 @@ body {
         flex-direction: column;
         gap: 10px;
         margin-top: 15px;
+        width: 100%;
+    }
+    .dropdown-content {
+        position: static;
+        box-shadow: none;
     }
     .container {
         padding: 20px;
@@ -494,6 +505,10 @@ body {
     }
     .Hiresearch h1 {
         font-size: 2rem;
+    }
+    .contact-container {
+        padding: 20px;
+        margin: 20px auto;
     }
     .Footer {
         flex-direction: column;
@@ -716,28 +731,6 @@ body {
     }
     .btn-apply {
         align-self: flex-start;
-    }
-}
-
-.HomeHeader{
-    display:flex;
-    position: relative;
-    justify-content: center;
-    align-items: center;
-    padding-top: 5%;
-    font-size: x-large;
-    font-weight: 400;
-    opacity: 0;
-    animation: fadeIn 2s ease-in-out forwards;
-}
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
     }
 }
 

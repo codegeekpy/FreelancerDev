@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>About Us - FreelancerDev</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="Navbar">
+        <img src="assets/logo2.png" alt="logo" class="navbar-logo">
+        <div class="title">
+            <h1>FREELANCER<span class="title-highlight">DEV</span></h1>
+        </div>
+        <div class="other">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="home.html" class="dropbtn">Explore</a>
+                    <div class="dropdown-content" id="myDropdown">
+                        <a href="#">Web Development</a>
+                        <a href="#">Graphic Design</a>
+                        <a href="#">UI/UX Design</a>
+                        <a href="#">Content Writing</a>
+                        <a href="#">Admin Support</a>
+                        <a href="#">Legal</a>
+                        <a href="#">Engineering</a>
+                    </div>
+                </li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="join.html">Join</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="HomeHeader">
+        <h1>About FreelancerDev</h1>
+    </div>
+
+    <div class="mainbody">
+        <div class="container" style="flex-direction: column; max-width: 900px;">
+            <div class="Message" style="width: 100%; margin-bottom: 30px;">
+                <p>Connecting talented freelancers with innovative projects from around the globe.</p>
+            </div>
+            <div class="text-content" style="background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <h2>Our Mission</h2>
+                <p>At FreelancerDev, our mission is to create economic opportunities so people have better lives. We are the world’s work marketplace, connecting millions of businesses with independent talent from around the globe. We serve everyone from one-person startups to 30% of the Fortune 100 with a powerful, trust-driven platform that enables companies and freelancers to work together in new ways that unlock their potential.</p>
+                <br>
+                <h2>Our Vision</h2>
+                <p>We envision a world where anyone can build their business, brand, or dream from the ground up. Our platform is designed to empower freelancers to grow their careers, and to help clients find the specialized skills they need to succeed. We believe that the best work is done in a flexible and secure environment.</p>
+                <br>
+                <h2>Why Choose Us?</h2>
+                <p>With over a decade of experience in the freelance industry, we have built a community based on trust, quality, and reliability. We offer a seamless and secure way to collaborate, pay, and get work done. Join the thousands of users who have found success on FreelancerDev.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="Footer">
+        <div class="footer-column">
+            <img src="assets/logo2.png" alt="FreelancerDev Logo">
+            <ul>
+                <li><a href="#">India/English</a></li>
+                <li><a href="#">Help</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Cookie Policy</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h2>Freelancer</h2>
+            <ul>
+                <li><a href="home.html">Categories</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Contests</a></li>
+                <li><a href="#">Freelancers</a></li>
+                <li><a href="#">Enterprise</a></li>
+                <li><a href="#">Challenges</a></li>
+                <li><a href="#">AI Development</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h2>About</h2>
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="#">How it works</a></li>
+                <li><a href="#">Investors</a></li>
+                <li><a href="#">Companies</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h2>Partners</h2>
+            <ul>
+                <li><a href="#">Naruto</a></li>
+                <li><a href="#">Dr.Devil</a></li>
+                <li><a href="#">SSR</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        /* When the user clicks on the button, toggle between hiding and showing the dropdown content */
+        document.querySelector('.dropbtn').addEventListener('click', function(event) {
+            if (this.getAttribute('href') === '#') {
+                event.preventDefault();
+                document.getElementById("myDropdown").classList.toggle("show");
+            }
+        });
+
+        // Close the dropdown menu if the user clicks outside of it
+        window.addEventListener('click', function(event) {
+            if (!event.target.closest('.dropdown')) {
+                var dropdowns = document.getElementsByClassName("dropdown-content");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
